@@ -17,5 +17,22 @@ for(i=2;i<=n;i++){
    fact*=i
 }
 printf("%d的阶乘是%d",n,fact);
+//求前50位素数
+int x=2;
+int cnt=0;//定义一个计数器
+while(cnt<50)
+   int isprime=1;
+   for(int i=2;i<x;i++){
+      if(x%i==0){
+         isprime=0;
+         break;
+}
+   if(isprime==1){
+      printf("%d",x);
+      cnt++;
+}
+   x++;
+}
+
 
 
