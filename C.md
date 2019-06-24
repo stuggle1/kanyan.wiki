@@ -41,5 +41,34 @@ for(i=1;i<=n;i++){
    sum+=1.0/x;
 }
 printf("前%d个数的倒数之和：%f",n,sum);
+//交错倒数之和
+int n;
+int i;
+double sum=0.0;
+double sign=1.0;
+for(i=1;i<=n;i++){
+   sum+=sign/i;
+   sign=-sign;
+}
+printf("前%d个数的交错倒数之和：%f",n,sum);
+//求两个数的最大公约数
+辗转相除法：a%b，a=b，b=t，if b==0,a就是最大公约数
+a  b  t
+12 18 12
+18 12 6
+12 6  0
+6  0
+int a;
+int b;
+int t;
+scanf_s("%d %d",&a,&b);
+while (b!=0){
+   t=a%b;
+   a=b;
+   b=t;
+}
+printf("最大公约数：%d",a);
+
+
 
 
