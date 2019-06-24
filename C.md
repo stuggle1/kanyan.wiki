@@ -33,6 +33,13 @@ while(cnt<50)
 }
    x++;
 }
-
+//求前n个数的倒数之和
+int n;
+int i;
+double sum=0.0;
+for(i=1;i<=n;i++){
+   sum+=1.0/x;
+}
+printf("前%d个数的倒数之和：%f",n,sum);
 
 
