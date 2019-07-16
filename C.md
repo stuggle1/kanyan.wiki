@@ -81,6 +81,21 @@ while(x!=-1){
 if(cnt>0)
 printf("这%d个数的平均数是%f",cnt,sum/cnt);
 
-
-
+//输入0-9数量不确定的整数，统计每个数出现的次数
+const int number=10;
+int x;
+int count[number];
+for(int i=0;i<number;i++){
+   count[i]=0;
+}
+scannf_s("%d",&x);
+while(x!=-1){
+   if(x>=0 && x<=9){
+      count[x] ++;
+}
+   scanf_s("%d",&x);
+}
+for(int j=0;j<number;j++){
+   printf("%d:%d次\n",j,count[j]);
+}
 
