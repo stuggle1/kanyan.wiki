@@ -68,6 +68,18 @@ while (b!=0){
    b=t;
 }
 printf("最大公约数：%d",a);
+//求平均数
+int x;
+int cnt=0;
+double sum=0.0;
+scanf_s("%d",&x);
+while(x!=-1){
+   sum+=x;
+   cnt++;
+   scanf_s("%d",&x);
+}
+if(cnt>0)
+printf("这%d个数的平均数是%f",cnt,sum/cnt);
 
 
 
