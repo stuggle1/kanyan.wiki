@@ -52,7 +52,7 @@ for(i=1;i<=n;i++){
 }
 printf("前%d个数的交错倒数之和：%f",n,sum);
 //求两个数的最大公约数
-辗转相除法：a%b，a=b，b=t，if b==0,a就是最大公约数
+辗转相除法：t=a%b，a=b，b=t，if b==0,a就是最大公约数
 a  b  t
 12 18 12
 18 12 6
@@ -81,7 +81,7 @@ while(x!=-1){
 if(cnt>0)
 printf("这%d个数的平均数是%f",cnt,sum/cnt);
 
-//输入0-9数量不确定的整数，统计每个数出现的次数
+//随机输入0-9数量不确定的整数，统计每个数出现的次数
 const int number=10;
 int x;
 int count[number];
@@ -98,4 +98,15 @@ while(x!=-1){
 for(int j=0;j<number;j++){
    printf("%d:%d次\n",j,count[j]);
 }
-
+//函数
+void sum(int begin,int end){
+   int i,sum=0;
+   for(i=begin;i<=end;i++){
+      sum+=i;
+}
+   printf("%d到%d的和是%d",begin,end,sum);
+}
+int main(){
+   sum(1,10);
+   sum(11,1111);
+}
