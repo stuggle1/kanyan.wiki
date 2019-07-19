@@ -110,3 +110,37 @@ int main(){
    sum(1,10);
    sum(11,1111);
 }
+//遍历二维数组
+int number[i][j];
+int a;
+for(i=0;i<10;i++){
+   for(j=0;j<10;j++){
+      a=number[i][j]=i*j;
+      printf("%d\t",a);
+}
+}
+//随机输入一个整数查找他在数组中的位置
+int search(int key,int a[],int length){
+   int i;
+   int ret=-1;
+   for(i=0;i<length;i++){
+      if(a[i]==key){
+         ret=i;
+         break;
+}
+}
+   return ret;
+}
+int main(){
+   int x;
+   int a[]={0,1,2,3,4,5}
+   int loc;
+   scanf_s("%d",&x);
+   loc=search(x,a,sizeof(a)/sizeof(a[0]));
+   if(loc!=-1){
+      printf("%d在第%d位",x,loc);
+}
+   else{
+      printf("这个数不在该数组中")；
+}
+}
