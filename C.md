@@ -144,3 +144,46 @@ int main(){
       printf("这个数不在该数组中")；
 }
 }
+//二分法
+int search(int a[],int k,int len){
+   int left=0;
+   int right=len-1;
+   int ret=-1;
+   while(right>left){
+      int mid=(left+right)/2;
+      if(a[mid]==k){
+         ret=mid;
+         break;
+}
+      else if(a[mid]>k){
+         right=mid-1;
+}
+      else{
+         left=mid+1;
+}
+}
+      return ret;
+}
+//选择排序
+int max(int a[],int len){
+   int maxid=0;
+   for(int i=1;i<len;i++){
+      if(a[i]>a[maxid]){
+         maxid=i;
+}
+}
+   return maxid;
+}
+int main(){
+   int a[]={4,3,2,1,0};
+   int len=sizeof(a)/sizeof(a[0]);
+   for(int i=len-1;i>0;i++){
+      int maxid=max(a,i+1);
+      int t=a[maxid]
+      a[maxid]=a[i];
+      a[i]=t;
+}
+   for(int i=0;i<len;i++){
+      printf("%d ",a[i]);
+}
+}
