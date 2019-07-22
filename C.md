@@ -177,7 +177,7 @@ int max(int a[],int len){
 int main(){
    int a[]={4,3,2,1,0};
    int len=sizeof(a)/sizeof(a[0]);
-   for(int i=len-1;i>0;i++){
+   for(int i=len-1;i>0;i--){
       int maxid=max(a,i+1);
       int t=a[maxid];
       a[maxid]=a[i];
