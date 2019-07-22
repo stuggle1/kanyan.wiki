@@ -179,7 +179,7 @@ int main(){
    int len=sizeof(a)/sizeof(a[0]);
    for(int i=len-1;i>0;i++){
       int maxid=max(a,i+1);
-      int t=a[maxid]
+      int t=a[maxid];
       a[maxid]=a[i];
       a[i]=t;
 }
